@@ -1,60 +1,59 @@
-# Hi, I'm Aaron Frazier Jr. 👋
+# Aaron Frazier Jr.
 
-### Full-Stack Software Engineer | Cybersecurity Professional | Founder, CEO & CTO
+**Full-Stack Software Engineer | Applied AI Development | Cybersecurity | Enterprise IT**
 
-I build secure, useful software at the intersection of **full-stack engineering**, **cybersecurity**, and **enterprise IT operations**. I bring more than nine years of experience supporting users, endpoints, networks, and business-critical systems—and I am now applying that operational judgment to software engineering.
+I combine nine years of enterprise IT experience with hands-on software development, secure API design, application troubleshooting and AI-assisted engineering. I develop portfolio projects through DivineGuard IT Services LLC and create technical education content through Access Granted.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Mrfrazier14-181717?logo=github)](https://github.com/Mrfrazier14)
-[![Email](https://img.shields.io/badge/Email-Aaron.frazier2%40snhu.edu-0057B8?logo=microsoftoutlook)](mailto:Aaron.frazier2@snhu.edu)
+[Portfolio](https://aaronfrazierpre.netlify.app) · [GitHub](https://github.com/Mrfrazier14) · [Contact](mailto:Aaron.frazier2@snhu.edu)
 
-## What I'm focused on
+## Engineering toolkit
 
-- Building **AI-powered full-stack web applications**
-- Developing secure APIs, accessible front ends, and reliable back-end services
-- Applying cybersecurity principles throughout the software development lifecycle
-- Growing **DivineGuard IT Services LLC** and its secure technology products
-- Preparing for full-stack software engineering and cybersecurity opportunities
-
-## Education
-
-- **Honors Bachelor of Science in Cybersecurity** — Southern New Hampshire University  
-  Expected graduation: **December 2026**
-- **Bachelor of Science in Computer Science** — Southern New Hampshire University  
-  **Dual enrollment, in progress** · Focused on software engineering and full-stack development
-- **Associate Degree in Cybersecurity, Honors** — Southern New Hampshire University
-- **UNLV Cyber Clinic** — Student analyst working on real-world cybersecurity assessments and client-focused security recommendations
-
-## Technical toolkit
-
-| Area | Technologies |
+| Area | Skills and tools |
 | --- | --- |
-| Languages | Java, Python, JavaScript, TypeScript, C, C#, SQL, HTML, CSS |
-| Front end | React, Next.js, Vue.js, Angular, Tailwind CSS, Bootstrap |
-| Back end | Node.js, Express.js, Django, Spring, .NET, ASP.NET, REST APIs |
-| Data | PostgreSQL, MySQL, MongoDB, Oracle, JSON |
-| Platforms | AWS, Azure, Docker, Kubernetes, Linux, macOS, Windows |
-| Security & IT | Vulnerability assessment, IAM, MFA, endpoint security, networking, Jamf Pro, ServiceNow, Active Directory |
+| Languages | Python, JavaScript, TypeScript, SQL, Java, C#, HTML, CSS |
+| Full stack | React, Next.js, Node.js, REST APIs, PostgreSQL, Prisma, Zod |
+| Development | Git, GitHub, Docker Compose, Playwright, debugging, technical documentation |
+| AI-assisted development | ChatGPT, Codex, prompt design, workflow prototyping, human review |
+| Security and IT | IAM, MFA, vulnerability assessment, networking, ServiceNow, Jamf Pro, Active Directory |
 
-## Current build
+## Portfolio focus
 
-### DivineGuard secure AI products
+- **Access Granted Academy:** full-stack learning platform project covering lessons, quizzes and learner progress.
+- **DGIT Lab Tracker:** security findings tracking project with API validation, relational persistence and testing.
+- **DivineGuard IT Services:** secure software prototypes and business workflow automation.
 
-I am developing portfolio-grade AI-powered web applications that combine practical automation, accessible user experiences, secure APIs, and cybersecurity thinking. Repositories and case studies will be published here as each project reaches a presentable milestone.
+These are portfolio development initiatives; production deployment and customer outcomes are not implied.
 
-## Experience snapshot
+## Applied AI engineering roadmap
 
-- **IT Support Desk I (Contract), Precisely** — Remote enterprise troubleshooting, access support, endpoint workflows, documentation, and escalation handoffs
-- **Cybersecurity Consultant / Student Analyst, Cyber Clinic** — Vulnerability assessments, security reviews, mitigation planning, and client-facing reporting
-- **Help Desk Technician / Lead Mac Administrator, Switch** — Tier 1–3 support, Apple fleet administration, Jamf Pro, MaaS360, secure onboarding, and compliance
-- **Founder, CEO & CTO, DivineGuard IT Services LLC** — Technology strategy, secure service delivery, and product development
+The following are learning and build targets, not claims of completed production systems.
 
-## Certifications
+- Python and FastAPI: typed APIs, validation, async requests and pytest.
+- LLM integration: OpenAI and Anthropic APIs, structured outputs, tool calling and local models with Ollama.
+- Retrieval-augmented generation: document ingestion, embeddings, pgvector, source citations and evaluation.
+- Agent workflows: bounded tool permissions, human approval, retries and audit trails.
+- Full-stack AI: React/Next.js interfaces, streaming responses, authentication and PostgreSQL.
+- Delivery: GitHub Actions, Docker, dependency scanning, deployment and observability.
 
-CompTIA Security+ · CompTIA Network+ · CompTIA A+ · Google Cybersecurity · Google IT Support · Full-Stack Development
+## Experience
 
-## Let's connect
+- DivineGuard IT Services LLC — Lead Full-Stack Software Engineer / portfolio development.
+- Precisely — IT Support Desk I (contract), enterprise application and endpoint troubleshooting.
+- Switch — Help Desk Technician / Lead Mac Administrator, endpoint administration and compliance.
+- UNLV Cyber Clinic — Cybersecurity Consultant / Student Analyst, assessments and reporting.
+- Technical education — hands-on IT instruction and Access Granted learning content.
 
-- GitHub: [github.com/Mrfrazier14](https://github.com/Mrfrazier14)
-- Email: [Aaron.frazier2@snhu.edu](mailto:Aaron.frazier2@snhu.edu)
+## Education and certifications
 
-> Building software with a defender's mindset and an operator's understanding of what users actually need.
+- SNHU — Associate degree in Cybersecurity, Honors.
+- SNHU — Bachelor's studies in Cybersecurity and Computer Science, in progress.
+- CompTIA Network+.
+- Google Cybersecurity and Google IT Support professional certificates.
+- Full-Stack Development certificate.
+- CompTIA Security+ — preparing for exam.
+
+## Engineering principles
+
+Build small, testable components. Document setup and tradeoffs. Protect secrets and user data. Evaluate AI outputs before relying on them. Use AI-assisted development responsibly and understand the code being shipped.
+
+Open to remote software engineering, applied AI, application support, cybersecurity and technical instruction opportunities.
